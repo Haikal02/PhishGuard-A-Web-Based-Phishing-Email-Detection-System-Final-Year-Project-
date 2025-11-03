@@ -1,0 +1,31 @@
+2025-07-22 20:17:56,165 - DEBUG - Received email content: Subject: Account Suspended - Immediate Action Required Dear User, Your PayPal account has been suspe...
+2025-07-22 20:17:56,839 - DEBUG - Successfully loaded model and vectorizer
+2025-07-22 20:17:56,840 - DEBUG - Prediction: 1, Probability: 0.7750028342243598
+2025-07-22 20:17:56,840 - DEBUG - Output: {"prediction": 1, "score": 0.7750028342243598, "reasons": ["\u26a0\ufe0f Phishing keywords: login, suspend, account, unauthorized, click, paypal, security", "\ud83c\udf10 Contains suspicious link (IP-based, shortened, or free domain)"]}
+2025-07-22 20:46:34,419 - DEBUG - Loading model and vectorizer
+2025-07-22 20:46:34,482 - DEBUG - Model and vectorizer loaded successfully
+2025-07-22 20:46:34,482 - DEBUG - Email content: Subject: account Information update Request Dear Customer, Please update your account details to con...
+2025-07-22 20:46:34,483 - DEBUG - Vectorizing email content
+2025-07-22 20:46:34,483 - DEBUG - Text vectorized, shape: (1, 262)
+2025-07-22 20:46:34,484 - DEBUG - Feature vector created, shape: (1, 263), link_feature: 0
+2025-07-22 20:46:34,484 - DEBUG - Prediction: 1, Score: 0.9253210743497143
+2025-07-22 20:46:34,484 - DEBUG - Reasons: ['\u26a0\ufe0f Phishing keywords: account, update']
+2025-07-22 20:46:34,485 - DEBUG - Output: {"prediction": 1, "score": 0.9253210743497143, "reasons": ["\u26a0\ufe0f Phishing keywords: account, update"]}
+2025-07-22 20:51:18,874 - DEBUG - Loading model and vectorizer
+2025-07-22 20:51:18,925 - DEBUG - Model and vectorizer loaded successfully
+2025-07-22 20:51:18,925 - DEBUG - Email content: Subject: account Information update Request Dear Customer, Please update your account details to con...
+2025-07-22 20:51:18,925 - DEBUG - Vectorizing email content
+2025-07-22 20:51:18,926 - DEBUG - Text vectorized, shape: (1, 262)
+2025-07-22 20:51:18,927 - DEBUG - Feature vector created, shape: (1, 263), link_feature: 0
+2025-07-22 20:51:18,927 - DEBUG - Prediction: 1, Score: 0.9253210743497143
+2025-07-22 20:51:18,927 - DEBUG - Reasons: ['\u26a0\ufe0f Phishing keywords: account, update']
+2025-07-22 20:51:18,927 - DEBUG - Output: {"prediction": 1, "score": 0.9253210743497143, "reasons": ["\u26a0\ufe0f Phishing keywords: account, update"]}
+2025-07-22 21:10:51,048 - DEBUG - Script started
+2025-07-22 21:10:51,048 - DEBUG - Starting prediction
+2025-07-22 21:10:51,048 - DEBUG - Loading model and vectorizer
+2025-07-22 21:10:51,112 - DEBUG - Model and vectorizer loaded successfully
+2025-07-22 21:10:51,112 - DEBUG - Email content: Subject: account Information update Request Dear Customer, Please update your account details to con...
+2025-07-22 21:10:51,112 - DEBUG - Vectorizing email content
+2025-07-22 21:10:51,114 - DEBUG - Text vectorized, shape: (1, 262)
+2025-07-22 21:10:51,114 - DEBUG - Feature vector created, shape: (1, 263), link_feature: 0
+2025-07-22 21:10:51,115 - DEBUG - Prediction: 1, Score: 0.9253210743497143

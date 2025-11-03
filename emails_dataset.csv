@@ -1,0 +1,12 @@
+label,text
+phishing,"Your account has been suspended. Please verify your credentials immediately to restore access."
+phishing,"We noticed unusual login attempt from new device. Click here to secure your account."
+phishing,"Update your payment information to continue your Netflix subscription."
+phishing,"Your PayPal account will be limited. Confirm your identity now."
+phishing,"Renewal required: Your Adobe subscription will expire soon. Update billing details."
+
+legitimate,"Your monthly newsletter is here! Check out the latest company updates."
+legitimate,"Thank you for your recent order. Your receipt is attached below."
+legitimate,"Team meeting scheduled tomorrow at 10AM."
+legitimate,"Your password change was successful. No further action required."
+legitimate,"Welcome to our service! You can manage your preferences anytime."

@@ -1,0 +1,2392 @@
+
+
+
+
+
+
+
+
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0, link_score: 1, combined_score: 0.6
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0, link_score: 1, combined_score: 0.6
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0, link_score: 0, combined_score: 0
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0, link_score: 1, combined_score: 0.6
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0, link_score: 1, combined_score: 0.6
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.85
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.76
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 0, combined_score: 0.06
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.76
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 0, combined_score: 0.06
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.76
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.85
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.4, link_score: 1, combined_score: 0.76
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.8
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 0, combined_score: 0.08
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 0, combined_score: 0.08
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.8
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 0, combined_score: 0.08
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.8
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+Detected IP-based URL: http://192.168.1.1/login.php
+ml_score: 0.5, link_score: 1, combined_score: 0.8
+Database insert successful
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Executing command: C:\Python311\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: account Information update Request
+Dear Customer,
+Please update your account details to continue enjoying our services.
+Visit our website at: https://customer-service.com/profile-update
+Contact support@service.com if you need assistance.
+Sincerely,
+Customer Support" 2>&1
+Raw Python output: 
+Return code: 1
+JSON decode error: Syntax error
+Executing command: C:\Python311\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: account Information update Request
+Dear Customer,
+Please update your account details to continue enjoying our services.
+Visit our website at: https://customer-service.com/profile-update
+Contact support@service.com if you need assistance.
+Sincerely,
+Customer Support" 2>&1
+Raw Python output: 
+Return code: 1
+JSON decode error: Syntax error
+Executing command: C:\Python311\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: account Information update Request
+Dear Customer,
+Please update your account details to continue enjoying our services.
+Visit our website at: https://customer-service.com/profile-update
+Contact support@service.com if you need assistance.
+Sincerely,
+Customer Support" 2>&1
+Raw Python output: 
+Return code: 1
+JSON decode error: Syntax error
+Python output: 
+JSON decode error: Syntax error
+ml_score: 0.2, link_score: 1, combined_score: 0.68
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: account Information update Request
+Dear Customer,
+Please update your account details to continue enjoying our services.
+Visit our website at: https://customer-service.com/profile-update
+Contact support@service.com if you need assistance.
+Sincerely,
+Customer Support" > C:\xampp\htdocs\phishguard\predict_output.json 2>&1
+Raw Python output: empty
+Return code: 0
+JSON decode error: Syntax error
+Keywords detected: account, update
+ml_score: 0.13333333333333, link_score: 1, combined_score: 0.65333333333333
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: account Information update Request
+Dear Customer,
+Please update your account details to continue enjoying our services.
+Visit our website at: https://customer-service.com/profile-update
+Contact support@service.com if you need assistance.
+Sincerely,
+Customer Support" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9019596761854072, "reasons": ["Phishing keywords: account, update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9019596761854072, "reasons": ["Phishing keywords: account, update"]}
+Python output: {"prediction": 1, "score": 0.9019596761854072, "reasons": ["Phishing keywords: account, update"]}
+ml_score: 0.90195967618541, link_score: 1, combined_score: 0.96078387047416
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Weekly Team Meeting Reminder
+Dear Team,
+Just a quick reminder about our weekly meeting tomorrow at 10 AM. We'll discuss project updates and next steps. Please bring your progress reports.
+Best regards,
+John Smith
+Team Lead" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+Python output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+ml_score: 0.18199413257812, link_score: 0, combined_score: 0.072797653031246
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Payment Confirmation Needed
+Dear Customer,
+We noticed a recent transaction on your account. Please confirm your payment details by replying to this email or contacting support@company.com. No urgent action is required.
+Thank you,
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7893761329638675, "reasons": ["Phishing keywords: confirm, payment"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7893761329638675, "reasons": ["Phishing keywords: confirm, payment"]}
+Python output: {"prediction": 1, "score": 0.7893761329638675, "reasons": ["Phishing keywords: confirm, payment"]}
+ml_score: 0.78937613296387, link_score: 0, combined_score: 0.31575045318555
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Urgent Account Update Required
+Dear Customer,
+Your account has been flagged for suspicious activity. Please update your details immediately at https://secure-login-service.com/update to avoid suspension. Contact support@secure-service.com if you need help.
+Sincerely,
+Security Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9398678748954323, "reasons": ["Phishing keywords: account, urgent, update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9398678748954323, "reasons": ["Phishing keywords: account, urgent, update"]}
+Python output: {"prediction": 1, "score": 0.9398678748954323, "reasons": ["Phishing keywords: account, urgent, update"]}
+ml_score: 0.93986787489543, link_score: 1, combined_score: 0.97594714995817
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Weekly Team Meeting Reminder
+Dear Team,
+Just a quick reminder about our weekly meeting tomorrow at 10 AM. We'll discuss project updates and next steps. Please bring your progress reports.
+Best regards,
+John Smith
+Team Lead" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+Python output: {"prediction": 0, "score": 0.1819941325781153, "reasons": []}
+ml_score: 0.18199413257812, link_score: 0, combined_score: 0.072797653031246
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: urgent account update Required Dear Customer, Your account has been flagged for suspicious activity. Please update your details immediately at https://secure-login-service.com/update to avoid suspension. Contact support@secure-service.com if you need help. Sincerely, security Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: urgent account update Required Dear Customer, Your account has been flagged for suspicious ...
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.9307993598869202
+DEBUG: Reasons: ['Phishing keywords: login, account, secure, urgent, update, security']
+{"prediction": 1, "score": 0.9307993598869202, "reasons": ["Phishing keywords: login, account, secure, urgent, update, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9307993598869202, "reasons": ["Phishing keywords: login, account, secure, urgent, update, security"]}
+Python output: {"prediction": 1, "score": 0.9307993598869202, "reasons": ["Phishing keywords: login, account, secure, urgent, update, security"]}
+ml_score: 0.93079935988692, link_score: 1, combined_score: 0.97231974395477
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Payment Confirmation Needed Dear Customer, We noticed a recent transaction on your account. Please confirm your payment details by replying to this email or contacting support@company.com. No urgent action is required. Thank you, Customer Service Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: Payment Confirmation Needed Dear Customer, We noticed a recent transaction on your account....
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.8664073052260717
+DEBUG: Reasons: ['Phishing keywords: account, confirm, urgent, payment']
+{"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+Python output: {"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+ml_score: 0.86640730522607, link_score: 0, combined_score: 0.34656292209043
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Account Notice – Verify Immediately
+
+Dear Customer,
+
+We noticed unusual activity in your account and for your protection, we've temporarily limited access.
+
+Please log in to verify your account and restore full access:
+
+👉 [https://www.paypal.com](http://malicious-site.com/secure-login)
+
+Failure to verify your identity within 24 hours may result in permanent suspension.
+
+Sincerely,  
+PayPal Security Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9416393614760924, "reasons": ["Phishing keywords: verify, account"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9416393614760924, "reasons": ["Phishing keywords: verify, account"]}
+Python output: {"prediction": 1, "score": 0.9416393614760924, "reasons": ["Phishing keywords: verify, account"]}
+ml_score: 0.94163936147609, link_score: 1, combined_score: 0.97665574459044
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Confirm that it's you
+ 
+Hi Ahmad,
+We're sending a security code to confirm that it's really you. Here's the code to enter in Facebook:
+01128933
+Don't share this code with anyone.
+
+If someone asks for this code
+Don't share this code with anyone, especially if they tell you that they work for Facebook or Meta. They may be trying to hack your account.
+
+Didn't request this?
+If you got this email but aren't trying to confirm it's your account, it's possible that someone is trying to hack your account. As long as you don't share this code with anyone, you don't need to take any further steps. If you'd like to make your account more secure, visit Security Checkup.
+ 
+Thanks,
+Facebook Security
+ 
+Wondering if this email is really from us? Visit the Help Centre to confirm: www.facebook.com/help/check-email" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+ml_score: 0.73289949085564, link_score: 0, combined_score: 0.29315979634225
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: Training Department <training@yourcompany.com>
+Subject: Upcoming Workshop – Time Management Skills
+
+Hi [Employee Name],
+
+We are pleased to announce a workshop on **Time Management Skills** scheduled for next Wednesday at 10:00 AM in the main conference room.
+
+Please confirm your attendance by replying to this email no later than Monday.
+
+Looking forward to seeing you there 
+
+Best regards,  
+Training Department  
+YourCompany" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.23872887554733208, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.23872887554733208, "reasons": []}
+Python output: {"prediction": 0, "score": 0.23872887554733208, "reasons": []}
+ml_score: 0.23872887554733, link_score: 0, combined_score: 0.095491550218933
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: PayPal Notifications <alerts@paypal-securemail.com>
+Subject: Verify Your PayPal Email Address
+
+Dear Valued Customer,
+
+We noticed that your PayPal email address needs to be re-verified to comply with our updated security policies.
+
+Please confirm your email address by clicking the secure link below:
+
+👉 https://paypal-securemail.com/verify
+
+If you’ve already completed this step, you can ignore this message.
+
+Thank you for helping us keep your account safe.
+
+Sincerely,  
+PayPal Security Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.4843508585274077, "reasons": ["Phishing keywords: secure, alert, paypal"]}
+
+Parsed JSON output: {"prediction": 0, "score": 0.4843508585274077, "reasons": ["Phishing keywords: secure, alert, paypal"]}
+Python output: {"prediction": 0, "score": 0.4843508585274077, "reasons": ["Phishing keywords: secure, alert, paypal"]}
+ml_score: 0.48435085852741, link_score: 1, combined_score: 0.79374034341096
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Monthly Company Newsletter - August 2025
+Dear Employees,
+
+Welcome to the August 2025 edition of our company newsletter  We're excited to share the latest updates and events happening within our organization.
+
+1. **Team Achievements**: Congratulations to the Marketing Team for their successful campaign launch last month, which increased customer engagement by 20 . Their innovative strategies have set a new benchmark for our brand.
+
+2. **Upcoming Events**: Join us for the annual company picnic on August 15th at Green Valley Park. Expect fun activities, food, and team-building games. RSVP by August 10th to hr@company.com.
+
+3. **Employee Spotlight**: This month, we’re highlighting Sarah Johnson from the IT department. Her work on streamlining our internal systems has saved countless hours. Read her full story on our intranet.
+
+4. **Training Opportunities**: We’re offering a new series of professional development workshops starting next week. Topics include leadership skills and project management. Check the schedule on our employee portal.
+
+If you have any questions or suggestions for future newsletters, please reach out to communications@company.com. We value your feedback 
+
+Best regards,
+Emma Thompson
+Communications Manager" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.37322863201186274, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.37322863201186274, "reasons": []}
+Python output: {"prediction": 0, "score": 0.37322863201186274, "reasons": []}
+ml_score: 0.37322863201186, link_score: 0, combined_score: 0.14929145280475
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Action Required: Confirm Your Recent Transaction
+Dear Valued Customer,
+
+We hope this message finds you well. Our system has detected a recent transaction on your account that requires your attention. To ensure the security of your account, please confirm the details of this transaction by replying to this email or contacting our support team at support@company-services.com.
+
+The transaction in question occurred on August 4, 2025, and involves a payment of $249.99. If this was not authorized by you, please let us know immediately so we can investigate further. No urgent action is needed, but addressing this promptly will help maintain your account’s integrity.
+
+For more details, you can view your transaction history on our official website. We also recommend reviewing our latest security tips to protect your personal information. If you have any questions or need assistance, our team is here to help.
+
+Thank you for your cooperation.
+
+Best regards,
+Customer Support Team
+Company Services" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+ml_score: 0.73289949085564, link_score: 0, combined_score: 0.29315979634225
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Action Required: Confirm Your Recent Transaction
+Dear Valued Customer,
+
+We hope this message finds you well. Our system has detected a recent transaction on your account that requires your attention. To ensure the security of your account, please confirm the details of this transaction by replying to this email or contacting our support team at support@company-services.com.
+
+The transaction in question occurred on August 4, 2025, and involves a payment of $249.99. If this was not authorized by you, please let us know immediately so we can investigate further. No urgent action is needed, but addressing this promptly will help maintain your account’s integrity.
+
+For more details, you can view your transaction history on our official website. We also recommend reviewing our latest security tips to protect your personal information. If you have any questions or need assistance, our team is here to help.
+
+Thank you for your cooperation.
+
+Best regards,
+Customer Support Team
+Company Services" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+ml_score: 0.73289949085564, link_score: 0, combined_score: 0.29315979634225
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Payment Confirmation Needed Dear Customer, We noticed a recent transaction on your account. Please confirm your payment details by replying to this email or contacting support@company.com. No urgent action is required. Thank you, Customer Service Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: Payment Confirmation Needed Dear Customer, We noticed a recent transaction on your account....
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.8664073052260717
+DEBUG: Reasons: ['Phishing keywords: account, confirm, urgent, payment']
+{"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+Python output: {"prediction": 1, "score": 0.8664073052260717, "reasons": ["Phishing keywords: account, confirm, urgent, payment"]}
+ml_score: 0.86640730522607, link_score: 0, combined_score: 0.34656292209043
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Urgent: Your Account Is at Risk - Update Now
+Dear Customer,
+
+Our security team has detected unauthorized activity on your account, and immediate action is required to prevent suspension. To secure your account, please update your login credentials and verify your identity by visiting our secure portal at https://account-secure-update.com/verify.
+
+Failure to update within 24 hours may result in your account being locked. This is a critical security measure to protect your personal information. Follow these steps:
+1. Click the link above to access the verification portal.
+2. Enter your current login details and create a new password.
+3. Confirm your identity with the provided instructions.
+
+If you encounter issues or have questions, contact our support team at support@secure-update.com. We apologize for any inconvenience and appreciate your prompt attention to this matter.
+
+Sincerely,
+Security Operations Team
+Global Services Inc." 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9414414585463518, "reasons": ["Phishing keywords: account, urgent, update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9414414585463518, "reasons": ["Phishing keywords: account, urgent, update"]}
+Python output: {"prediction": 1, "score": 0.9414414585463518, "reasons": ["Phishing keywords: account, urgent, update"]}
+ml_score: 0.94144145854635, link_score: 1, combined_score: 0.97657658341854
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Action Required: Confirm Your Recent Transaction
+Dear Valued Customer,
+We hope this message finds you well. Our system has detected a recent transaction on your account that requires your attention. To ensure the security of your account, please confirm the details of this transaction by replying to this email or contacting our support team at support@company-services.com.
+The transaction in question occurred on August 4, 2025, and involves a payment of $249.99. If this was not authorized by you, please let us know immediately so we can investigate further. No urgent action is needed, but addressing this promptly will help maintain your account’s integrity.
+For more details, you can view your transaction history on our official website. We also recommend reviewing our latest security tips to protect your personal information. If you have any questions or need assistance, our team is here to help.
+Thank you for your cooperation.
+Best regards,
+Customer Support Team
+Company Services" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+Python output: {"prediction": 1, "score": 0.732899490855636, "reasons": ["Phishing keywords: confirm"]}
+ml_score: 0.73289949085564, link_score: 0, combined_score: 0.29315979634225
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important account Notice Dear Customer, We noticed a recent login attempt from a new device. For your safety, please verify your account activity. Click the link below to confirm your identity and avoid any service interruption: https://secure-update-checker.com/login-verification If you did not make this request, please ignore this message. Thank you, security Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: Important account Notice Dear Customer, We noticed a recent login attempt from a new device...
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.9634042234756355
+DEBUG: Reasons: ['Phishing keywords: verify, login, account, confirm, secure, click, update, security, identity, link']
+{"prediction": 1, "score": 0.9634042234756355, "reasons": ["Phishing keywords: verify, login, account, confirm, secure, click, update, security, identity, link"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9634042234756355, "reasons": ["Phishing keywords: verify, login, account, confirm, secure, click, update, security, identity, link"]}
+Python output: {"prediction": 1, "score": 0.9634042234756355, "reasons": ["Phishing keywords: verify, login, account, confirm, secure, click, update, security, identity, link"]}
+ml_score: 0.96340422347564, link_score: 1, combined_score: 0.98536168939025
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: Microsoft Account Services <support@microsoft-security.com>
+Subject: Important Notice – Action Required for Your Microsoft Account
+
+Dear User,
+
+We are reaching out to inform you about an important update regarding your Microsoft Account. Our system has recently detected unusual sign-in activity that may indicate unauthorized access. To protect your account, we have temporarily limited certain features until you confirm your identity. Please note that failure to take immediate action could result in restricted access to your emails, documents, and cloud storage.
+
+What happened?
+We detected multiple sign-in attempts from different locations, including:
+- New York, USA
+- London, UK
+- Kuala Lumpur, Malaysia
+
+Since these locations do not match your usual login activity, we need you to verify your account information.
+
+What you need to do:
+1. Confirm your identity by visiting our secure verification portal:  
+   👉 [Verify Account](http://microsoft-security-verification.com/login)
+
+2. Once logged in, you will be asked to re-enter your account credentials and answer a few security questions. This will allow us to confirm your identity and restore your account access.
+
+3. After verification, you will be redirected to a confirmation page. For more details about protecting your account, please visit:  
+   👉 [Microsoft Security Center](http://microsoft-helpdesk-support.com/security)
+
+Additional Information:
+- If you fail to verify your account within the next 48 hours, your account will remain locked and some services may be permanently disabled.
+- You may also experience loss of access to important files in OneDrive, Office 365 documents, and Outlook messages.
+- To prevent future disruptions, we highly recommend enabling Two-Factor Authentication on your account by visiting:  
+   👉 [Enable 2FA](http://microsoft-login-auth.com/setup)
+
+Security Tips:
+We strongly encourage you to follow these basic security guidelines:
+- Never share your password with anyone. Microsoft will never ask for your password by email.  
+- Always use strong, unique passwords that include a combination of uppercase letters, lowercase letters, numbers, and special characters.  
+- Keep your recovery phone number and email address up-to-date.  
+- Learn how to recognize suspicious emails by reviewing our phishing prevention guide:  
+   👉 [Learn More About Phishing](http://microsoft-safety-tips.com/phishing)
+
+This notification was sent to help ensure your account remains safe and protected. Thank you for your prompt attention to this matter. We understand this process may cause some inconvenience, but your security is our top priority.
+
+If you believe this message has been sent in error, or you have already verified your account, please disregard this email. However, please be aware that failure to act could result in permanent loss of services associated with your Microsoft Account.
+
+Sincerely,  
+Microsoft Account Security Team
+Microsoft Corporation" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+ml_score: 0.84819519900169, link_score: 1, combined_score: 0.93927807960068
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: Amazon Support <notice@amazon-updates.com>
+Subject: Delivery Update – Confirm Your Shipping Address
+
+Hello Customer,
+
+We hope you are enjoying your shopping experience with Amazon.  
+We noticed that one of your recent orders may have an incomplete shipping address. To avoid any delivery delays, please take a moment to confirm your details.
+
+Order ID: #47283929
+Item: Wireless Bluetooth Headphones
+Status: Pending Address Confirmation
+
+To confirm your shipping address, click the link below:
+👉 [Confirm Address](http://amazon-delivery-check.com/confirm)
+
+If your address is correct, no further action is required and your package will be shipped shortly.
+
+Thank you for choosing Amazon. We value your trust and look forward to serving you again.
+
+Amazon Customer Service" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.37677868373250806, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 0, "score": 0.37677868373250806, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 0, "score": 0.37677868373250806, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.37677868373251, link_score: 0, combined_score: 0.150711473493
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Hello,
+
+We recently noticed unusual activity in your account. For your security, we need you to confirm your identity.
+
+Please verify your account details by visiting the link below:
+👉 http://bit.ly/secure-update
+
+If you do not take action within 24 hours, access to some features may be temporarily suspended.
+
+This is a routine security measure to keep your account safe.
+
+Thank you,
+Account Security Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.4513164406954403, "reasons": []}
+Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": []}
+ml_score: 0.45131644069544, link_score: 1, combined_score: 0.78052657627818
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 1, combined_score: 0.8965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 1, combined_score: 0.8965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t  your preferences recently.  
+To ensure you continue receiving  please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your  by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 1, combined_score: 0.8965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important  About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: 
+
+This link is secure and belongs to our main website.  
+We will never ask for your  by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+ml_score: 0.43250123963239, link_score: 0, combined_score: 0.17300049585296
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: 
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 0, combined_score: 0.2965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important  About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+ preferences: https://example.com/-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your  by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+ml_score: 0.43250123963239, link_score: 0, combined_score: 0.17300049585296
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important  About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+Python output: {"prediction": 0, "score": 0.43250123963239084, "reasons": []}
+ml_score: 0.43250123963239, link_score: 0, combined_score: 0.17300049585296
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: 
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 0, combined_score: 0.2965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 0, combined_score: 0.2965781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: Microsoft Account Services <support@microsoft-security.com>
+Subject: Important Notice – Action Required for Your Microsoft Account
+
+Dear User,
+
+We are reaching out to inform you about an important update regarding your Microsoft Account. Our system has recently detected unusual sign-in activity that may indicate unauthorized access. To protect your account, we have temporarily limited certain features until you confirm your identity. Please note that failure to take immediate action could result in restricted access to your emails, documents, and cloud storage.
+
+What happened?
+We detected multiple sign-in attempts from different locations, including:
+- New York, USA
+- London, UK
+- Kuala Lumpur, Malaysia
+
+Since these locations do not match your usual login activity, we need you to verify your account information.
+
+What you need to do:
+1. Confirm your identity by visiting our secure verification portal:  
+   👉 [Verify Account](http://microsoft-security-verification.com/login)
+
+2. Once logged in, you will be asked to re-enter your account credentials and answer a few security questions. This will allow us to confirm your identity and restore your account access.
+
+3. After verification, you will be redirected to a confirmation page. For more details about protecting your account, please visit:  
+   👉 [Microsoft Security Center](http://microsoft-helpdesk-support.com/security)
+
+Additional Information:
+- If you fail to verify your account within the next 48 hours, your account will remain locked and some services may be permanently disabled.
+- You may also experience loss of access to important files in OneDrive, Office 365 documents, and Outlook messages.
+- To prevent future disruptions, we highly recommend enabling Two-Factor Authentication on your account by visiting:  
+   👉 [Enable 2FA](http://microsoft-login-auth.com/setup)
+
+Security Tips:
+We strongly encourage you to follow these basic security guidelines:
+- Never share your password with anyone. Microsoft will never ask for your password by email.  
+- Always use strong, unique passwords that include a combination of uppercase letters, lowercase letters, numbers, and special characters.  
+- Keep your recovery phone number and email address up-to-date.  
+- Learn how to recognize suspicious emails by reviewing our phishing prevention guide:  
+   👉 [Learn More About Phishing](http://microsoft-safety-tips.com/phishing)
+
+This notification was sent to help ensure your account remains safe and protected. Thank you for your prompt attention to this matter. We understand this process may cause some inconvenience, but your security is our top priority.
+
+If you believe this message has been sent in error, or you have already verified your account, please disregard this email. However, please be aware that failure to act could result in permanent loss of services associated with your Microsoft Account.
+
+Sincerely,  
+Microsoft Account Security Team
+Microsoft Corporation" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+ml_score: 0.84819519900169, link_score: 0, combined_score: 0.33927807960068
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: PayPal Security Alert support@paypal-security-check.com
+
+Subject: Urgent Security Alert – Verify Your Account Immediately
+
+Dear Valued Customer,
+
+We have recently noticed unusual activity in your PayPal account. To ensure the safety of your funds, your account has been temporarily placed under review. If you do not act within the next 24 hours, your account may be permanently restricted, and you will lose access to your balance and recent transactions.
+
+What Happened?
+
+Our automated system detected login attempts from multiple locations, including:
+
+Moscow, Russia
+
+Beijing, China
+
+Lagos, Nigeria
+
+Since these logins do not match your usual behavior, we require you to confirm your identity urgently.
+
+Immediate Action Required
+
+Please visit our secure verification page by clicking the link below:
+👉 Verify My Account
+
+Once there, enter your email, password, and credit card details to restore full account access.
+
+After successful verification, your account will be reactivated within 2 hours.
+
+Important Notice
+
+If you fail to verify your account within 24 hours, your account will be locked permanently. You may also experience:
+
+Loss of access to recent transactions
+
+Automatic cancellation of subscriptions linked to PayPal
+
+Inability to withdraw your balance
+
+Security Recommendations
+
+To prevent this situation in the future, please follow these best practices:
+
+Always verify your login credentials regularly
+
+Store your password in a safe place
+
+Visit our verification portal frequently to ensure your details are up to date
+👉 Update Security Details
+
+Why Verification Is Necessary
+
+We take your security very seriously. Without verifying your information, our system cannot confirm whether you are the rightful owner of this account.
+
+This process is in line with PayPal’s compliance policy to reduce fraud and ensure account safety. Please remember, this is your last chance to restore your account access.
+
+Final Warning
+
+Failure to comply with this verification request will result in permanent suspension of your PayPal account. We will also report your account as suspicious to the Financial Crimes Enforcement Network (FinCEN).
+
+👉 Verify My Account Now
+
+We thank you for your immediate cooperation and apologize for any inconvenience this may cause.
+
+Sincerely,
+PayPal Security Department
+PayPal Inc." 2>&1
+Raw Python output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+Python output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+ml_score: 0.55949308479328, link_score: 0, combined_score: 0.22379723391731
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: LinkedIn Updates updates@linkedin.com
+
+Subject: Weekly Professional Digest – New Opportunities & Insights
+
+Hello [First Name],
+
+Here’s your personalized LinkedIn weekly digest  Stay up to date with the latest professional news, trending posts, and exciting job opportunities tailored just for you.
+
+Top Professional Highlights This Week
+
+Your Connections Got Promoted: 5 of your connections have recently been promoted to leadership positions. Congratulate them and strengthen your network.
+
+Trending in Cybersecurity: Over 10,000 professionals are engaging with discussions around Artificial Intelligence and security best practices. Join the conversation and showcase your expertise.
+
+Recommended Courses: Explore our new online courses on leadership, project management, and cloud security.
+
+Opportunities You Might Like
+
+Cybersecurity Analyst – Google (Singapore)
+
+IT Risk Consultant – PwC (Kuala Lumpur)
+
+Cloud Security Engineer – Amazon Web Services (Remote)
+
+Click here to view more opportunities → LinkedIn Jobs
+
+Professional Development
+
+LinkedIn Learning has added 200+ new courses this month. Here are a few that may interest you:
+
+Introduction to Data Privacy
+
+Advanced Cloud Security
+
+Public Speaking for Professionals
+
+Start learning today → LinkedIn Learning
+
+Tips to Grow Your Network
+
+Connect with colleagues and classmates who share similar professional goals.
+
+Share articles, opinions, or experiences to build your reputation as a thought leader.
+
+Stay active by endorsing skills of your peers – they may return the favor 
+
+Security Reminder
+
+We care about your privacy and security:
+
+Always log in through the official website: linkedin.com
+.
+
+Never share your password in emails.
+
+Enable Two-Factor Authentication in your account settings.
+
+Stay Connected
+
+With LinkedIn, you can grow your professional career, meet industry experts, and discover new trends. Keep checking your feed daily for fresh updates tailored to your industry.
+
+Thank you for being part of the LinkedIn community. We look forward to supporting your career journey 
+
+Sincerely,
+The LinkedIn Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+
+Parsed JSON output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+ml_score: 0.45131644069544, link_score: 0, combined_score: 0.18052657627818
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: Microsoft Account Services <support@microsoft-security.com>
+Subject: Important Notice – Action Required for Your Microsoft Account
+
+Dear User,
+
+We are reaching out to inform you about an important update regarding your Microsoft Account. Our system has recently detected unusual sign-in activity that may indicate unauthorized access. To protect your account, we have temporarily limited certain features until you confirm your identity. Please note that failure to take immediate action could result in restricted access to your emails, documents, and cloud storage.
+
+What happened?
+We detected multiple sign-in attempts from different locations, including:
+- New York, USA
+- London, UK
+- Kuala Lumpur, Malaysia
+
+Since these locations do not match your usual login activity, we need you to verify your account information.
+
+What you need to do:
+1. Confirm your identity by visiting our secure verification portal:  
+   👉 [Verify Account](http://microsoft-security-verification.com/login)
+
+2. Once logged in, you will be asked to re-enter your account credentials and answer a few security questions. This will allow us to confirm your identity and restore your account access.
+
+3. After verification, you will be redirected to a confirmation page. For more details about protecting your account, please visit:  
+   👉 [Microsoft Security Center](http://microsoft-helpdesk-support.com/security)
+
+Additional Information:
+- If you fail to verify your account within the next 48 hours, your account will remain locked and some services may be permanently disabled.
+- You may also experience loss of access to important files in OneDrive, Office 365 documents, and Outlook messages.
+- To prevent future disruptions, we highly recommend enabling Two-Factor Authentication on your account by visiting:  
+   👉 [Enable 2FA](http://microsoft-login-auth.com/setup)
+
+Security Tips:
+We strongly encourage you to follow these basic security guidelines:
+- Never share your password with anyone. Microsoft will never ask for your password by email.  
+- Always use strong, unique passwords that include a combination of uppercase letters, lowercase letters, numbers, and special characters.  
+- Keep your recovery phone number and email address up-to-date.  
+- Learn how to recognize suspicious emails by reviewing our phishing prevention guide:  
+   👉 [Learn More About Phishing](http://microsoft-safety-tips.com/phishing)
+
+This notification was sent to help ensure your account remains safe and protected. Thank you for your prompt attention to this matter. We understand this process may cause some inconvenience, but your security is our top priority.
+
+If you believe this message has been sent in error, or you have already verified your account, please disregard this email. However, please be aware that failure to act could result in permanent loss of services associated with your Microsoft Account.
+
+Sincerely,  
+Microsoft Account Security Team
+Microsoft Corporation" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+Python output: {"prediction": 1, "score": 0.8481951990016887, "reasons": ["Phishing keywords: account, security"]}
+ml_score: 0.84819519900169, link_score: 1, combined_score: 0.93927807960068
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: LinkedIn Updates updates@linkedin.com
+
+Subject: Weekly Professional Digest – New Opportunities & Insights
+
+Hello [First Name],
+
+Here’s your personalized LinkedIn weekly digest  Stay up to date with the latest professional news, trending posts, and exciting job opportunities tailored just for you.
+
+Top Professional Highlights This Week
+
+Your Connections Got Promoted: 5 of your connections have recently been promoted to leadership positions. Congratulate them and strengthen your network.
+
+Trending in Cybersecurity: Over 10,000 professionals are engaging with discussions around Artificial Intelligence and security best practices. Join the conversation and showcase your expertise.
+
+Recommended Courses: Explore our new online courses on leadership, project management, and cloud security.
+
+Opportunities You Might Like
+
+Cybersecurity Analyst – Google (Singapore)
+
+IT Risk Consultant – PwC (Kuala Lumpur)
+
+Cloud Security Engineer – Amazon Web Services (Remote)
+
+Click here to view more opportunities → LinkedIn Jobs
+
+Professional Development
+
+LinkedIn Learning has added 200+ new courses this month. Here are a few that may interest you:
+
+Introduction to Data Privacy
+
+Advanced Cloud Security
+
+Public Speaking for Professionals
+
+Start learning today → LinkedIn Learning
+
+Tips to Grow Your Network
+
+Connect with colleagues and classmates who share similar professional goals.
+
+Share articles, opinions, or experiences to build your reputation as a thought leader.
+
+Stay active by endorsing skills of your peers – they may return the favor 
+
+Security Reminder
+
+We care about your privacy and security:
+
+Always log in through the official website: linkedin.com
+.
+
+Never share your password in emails.
+
+Enable Two-Factor Authentication in your account settings.
+
+Stay Connected
+
+With LinkedIn, you can grow your professional career, meet industry experts, and discover new trends. Keep checking your feed daily for fresh updates tailored to your industry.
+
+Thank you for being part of the LinkedIn community. We look forward to supporting your career journey 
+
+Sincerely,
+The LinkedIn Team" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+
+Parsed JSON output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+Python output: {"prediction": 0, "score": 0.4513164406954403, "reasons": ["Phishing keywords: update, link"]}
+ml_score: 0.45131644069544, link_score: 0, combined_score: 0.18052657627818
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "From: PayPal Security Alert support@paypal-security-check.com
+
+Subject: Urgent Security Alert – Verify Your Account Immediately
+
+Dear Valued Customer,
+
+We have recently noticed unusual activity in your PayPal account. To ensure the safety of your funds, your account has been temporarily placed under review. If you do not act within the next 24 hours, your account may be permanently restricted, and you will lose access to your balance and recent transactions.
+
+What Happened?
+
+Our automated system detected login attempts from multiple locations, including:
+
+Moscow, Russia
+
+Beijing, China
+
+Lagos, Nigeria
+
+Since these logins do not match your usual behavior, we require you to confirm your identity urgently.
+
+Immediate Action Required
+
+Please visit our secure verification page by clicking the link below:
+👉 Verify My Account
+
+Once there, enter your email, password, and credit card details to restore full account access.
+
+After successful verification, your account will be reactivated within 2 hours.
+
+Important Notice
+
+If you fail to verify your account within 24 hours, your account will be locked permanently. You may also experience:
+
+Loss of access to recent transactions
+
+Automatic cancellation of subscriptions linked to PayPal
+
+Inability to withdraw your balance
+
+Security Recommendations
+
+To prevent this situation in the future, please follow these best practices:
+
+Always verify your login credentials regularly
+
+Store your password in a safe place
+
+Visit our verification portal frequently to ensure your details are up to date
+👉 Update Security Details
+
+Why Verification Is Necessary
+
+We take your security very seriously. Without verifying your information, our system cannot confirm whether you are the rightful owner of this account.
+
+This process is in line with PayPal’s compliance policy to reduce fraud and ensure account safety. Please remember, this is your last chance to restore your account access.
+
+Final Warning
+
+Failure to comply with this verification request will result in permanent suspension of your PayPal account. We will also report your account as suspicious to the Financial Crimes Enforcement Network (FinCEN).
+
+👉 Verify My Account Now
+
+We thank you for your immediate cooperation and apologize for any inconvenience this may cause.
+
+Sincerely,
+PayPal Security Department
+PayPal Inc." 2>&1
+Raw Python output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+Python output: {"prediction": 1, "score": 0.5594930847932773, "reasons": ["Phishing keywords: alert, paypal, security"]}
+ml_score: 0.55949308479328, link_score: 0, combined_score: 0.22379723391731
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important update About Your Newsletter Subscription Dear user, We noticed you haven’t updated your preferences recently. To ensure you continue receiving updates, please review your details. update preferences: https://example.com/update-preferences This link is secure and belongs to our main website. We will never ask for your password by email. Thank you, Customer Service Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: Important update About Your Newsletter Subscription Dear user, We noticed you haven�t updat...
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.815999168769204
+DEBUG: Reasons: ['Phishing keywords: password, secure, update, link']
+{"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+Python output: {"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+ml_score: 0.8159991687692, link_score: 1, combined_score: 0.92639966750768
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important update About Your Newsletter Subscription Dear user, We noticed you haven’t updated your preferences recently. To ensure you continue receiving updates, please review your details. update preferences: https://example.com/update-preferences This link is secure and belongs to our main website. We will never ask for your password by email. Thank you, Customer Service Team" 2>&1
+Raw Python output: DEBUG: Script started
+DEBUG: Starting prediction
+DEBUG: Loading model and vectorizer
+DEBUG: Model and vectorizer loaded
+DEBUG: Email content: Subject: Important update About Your Newsletter Subscription Dear user, We noticed you haven�t updat...
+DEBUG: Vectorizing email content
+DEBUG: Text vectorized, shape: (1, 262)
+DEBUG: Feature vector created, shape: (1, 263), link_feature: 0
+DEBUG: Prediction: 1, Score: 0.815999168769204
+DEBUG: Reasons: ['Phishing keywords: password, secure, update, link']
+{"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+Python output: {"prediction": 1, "score": 0.815999168769204, "reasons": ["Phishing keywords: password, secure, update, link"]}
+ml_score: 0.8159991687692, link_score: 1, combined_score: 0.92639966750768
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah" 2>&1
+Raw Python output: {"prediction": 0, "score": 0.24193789110333966, "reasons": []}
+
+Parsed JSON output: {"prediction": 0, "score": 0.24193789110333966, "reasons": []}
+Python output (decoded): {"prediction": 0, "score": 0.24193789110333966, "reasons": []}
+ml_score: 0.24193789110334, link_score: 0, combined: 0.096775156441336
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9188037052487146, "reasons": ["Phishing keywords: account"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9188037052487146, "reasons": ["Phishing keywords: account"]}
+Python output (decoded): {"prediction": 1, "score": 0.9188037052487146, "reasons": ["Phishing keywords: account"]}
+ml_score: 0.91880370524871, link_score: 0.4, combined: 0.60752148209949
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.9606705922424452, "reasons": ["Phishing keywords: verify, account, urgent, bank"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.9606705922424452, "reasons": ["Phishing keywords: verify, account, urgent, bank"]}
+Python output (decoded): {"prediction": 1, "score": 0.9606705922424452, "reasons": ["Phishing keywords: verify, account, urgent, bank"]}
+ml_score: 0.96067059224245, link_score: 1, combined: 0.98426823689698
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output (decoded): {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 0.4, combined: 0.5365781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Update About Your Newsletter Subscription
+
+Dear user,  
+
+We noticed you haven’t updated your preferences recently.  
+To ensure you continue receiving updates, please review your details.  
+
+Update preferences: https://example.com/update-preferences  
+
+This link is secure and belongs to our main website.  
+We will never ask for your password by email.  
+
+Thank you,  
+Customer Service Team" 2>&1
+Raw Python output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+
+Parsed JSON output: {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+Python output (decoded): {"prediction": 1, "score": 0.7414453653579895, "reasons": ["Phishing keywords: update"]}
+ml_score: 0.74144536535799, link_score: 0.4, combined: 0.5365781461432
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: 
+ml_score: 0, link_score: 0, combined: 0
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: account, click, security
+ml_score: 0.2, link_score: 0.4, combined: 0.32
+Database insert successful
+Executing command: C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: verify, account, unauthorized, bank, secure, security
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+[2025-10-10 14:56:48] Executing command: python "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+[2025-10-10 14:56:48] Raw Python output: null
+[2025-10-10 14:56:48] Parsed JSON output: empty
+[2025-10-10 14:56:48] JSON decode error: No error
+[2025-10-10 14:56:48] Keywords detected: verify, login, account, urgent, unauthorized, bank, secure, suspended, security
+[2025-10-10 14:56:48] ml_score: 0.3, link_score: 1, combined: 0.72
+[2025-10-10 14:56:48] Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: verify, account, unauthorized, bank, secure, security
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: verify, account, unauthorized, bank, secure, security
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: account, click, security
+ml_score: 0.2, link_score: 0.4, combined: 0.32
+Database insert successful
+[2025-10-10 16:11:05] Executing: C:^\Users^\Ahmad Haikal^\AppData^\Local^\Programs^\Python^\Python312^\python.exe "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+[2025-10-10 16:11:05] Raw Python output:
+NULL
+[2025-10-10 16:11:05] Parsed JSON output: EMPTY
+[2025-10-10 16:11:05] ML fallback used. keyword_count=10, ml_score=0.35
+[2025-10-10 16:11:05] Link analysis: links=2, link_score=1
+[2025-10-10 16:11:05] Reasons so far: ["ML model failed, fallback keyword detection: 10 risky keywords found","Keywords detected: verify, login, account, urgent, unauthorized, bank, secure, suspended, security, identity","Link uses raw IP address: http:\/\/192.168.1.100\/verify-account","Suspicious keyword in URL (verify): http:\/\/192.168.1.100\/verify-account","Shortened URL detected: http:\/\/bit.ly\/secure-login","Suspicious keyword in URL (login): http:\/\/bit.ly\/secure-login"]
+[2025-10-10 16:11:05] DB insert success. id=135
+[2025-10-10 16:11:05] Final => phishing_score=67.5, threat_level=Medium
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Keywords detected: verify, account, unauthorized, bank, secure, security
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>&1
+Raw Python output: null
+Error: Python script execution failed. Check if C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe and C:\xampp\htdocs\phishguard\predict.py are correct.
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department"
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department"
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team"
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0.2, link_score: 0.4, combined: 0.32
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah"
+Raw Python output: null
+Parsed JSON output: empty
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0, link_score: 0, combined: 0
+Database insert successful
+Executing command: C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe C:\xampp\htdocs\phishguard\predict.py "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department"
+Raw Python output: null
+Error: No output from Python script. Check paths and permissions.
+JSON decode error: Syntax error
+Attempted JSON string: 
+ml_score: 0.3, link_score: 1, combined: 0.72
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+ml_score: 0.94696381134896, link_score: 1, combined: 0.97878552453958
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+ml_score: 0.89652662837134, link_score: 0.4, combined: 0.59861065134853
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.26840146036579465, \"reasons\": []}
+
+Parsed JSON output: {\"prediction\": 0, \"score\": 0.26840146036579465, \"reasons\": []}
+Python output (decoded): {\"prediction\": 0, \"score\": 0.26840146036579465, \"reasons\": []}
+ml_score: 0.26840146036579, link_score: 0, combined: 0.10736058414632
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Immediate Action Required – Your Bank Account Has Been Compromised
+
+Body:
+Dear Valued Customer,
+
+Our security system detected multiple unauthorized transactions from your online banking account. To prevent further loss, your account has been temporarily suspended.
+
+To restore access, you must verify your identity immediately using the secure link below:
+👉 Verify Account Now
+
+If you do not complete verification within the next 12 hours, your account and associated cards will be permanently blocked for security reasons.
+
+Recent suspicious activities include:
+
+Login attempt from Russia
+
+Transaction of RM3,500 to an unregistered account
+
+For your protection, please do not ignore this notice.
+To learn more about account security, visit:
+👉 Bank Security Center
+
+Thank you for your prompt attention.
+
+Sincerely,
+Online Banking Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8788743480941363, \"reasons\": [\"Phishing keywords: account, bank\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.8788743480941363, \"reasons\": [\"Phishing keywords: account, bank\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.8788743480941363, \"reasons\": [\"Phishing keywords: account, bank\"]}
+ml_score: 0.87887434809414, link_score: 0, combined: 0.35154973923765
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+ml_score: 0.89652662837134, link_score: 0.4, combined: 0.59861065134853
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+ml_score: 0.94696381134896, link_score: 1, combined: 0.97878552453958
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+
+Parsed JSON output: {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+Python output (decoded): {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+ml_score: 0.16495884920162, link_score: 0, combined: 0.065983539680648
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Billing Dept <billing@adobesupport-updates.net>
+Subject: Action Required: Subscription Renewal Pending
+
+Dear Customer,
+
+Our system shows your Creative Cloud subscription has an issue with the current payment method and will expire soon. To make sure you do not lose access to your projects and cloud files, please verify and update your billing details.
+
+Account ID: AC-472839
+Amount due: USD 29.99
+
+Verify here (this is a direct link to update your payment info): https://adobe-cloud-services.net/renewal/AC-472839
+
+We request that you complete this update within 72 hours to avoid temporary suspension of services. If you have already updated your payment method in the last 48 hours, no action is required.
+
+For questions, you can contact our billing team at billing-support@adobe.com or visit our support center: https://support.adobe.com/en/account-billing
+
+Thank you,
+Adobe Billing Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+ml_score: 0.53613502546615, link_score: 0, combined: 0.21445401018646
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+
+Parsed JSON output: {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+Python output (decoded): {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+ml_score: 0.46824494189326, link_score: 0.8, combined: 0.6672979767573
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+
+Parsed JSON output: {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+Python output (decoded): {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+ml_score: 0.16495884920162, link_score: 0, combined: 0.049487654760486
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Billing Dept <billing@adobesupport-updates.net>
+Subject: Action Required: Subscription Renewal Pending
+
+Dear Customer,
+
+Our system shows your Creative Cloud subscription has an issue with the current payment method and will expire soon. To make sure you do not lose access to your projects and cloud files, please verify and update your billing details.
+
+Account ID: AC-472839
+Amount due: USD 29.99
+
+Verify here (this is a direct link to update your payment info): https://adobe-cloud-services.net/renewal/AC-472839
+
+We request that you complete this update within 72 hours to avoid temporary suspension of services. If you have already updated your payment method in the last 48 hours, no action is required.
+
+For questions, you can contact our billing team at billing-support@adobe.com or visit our support center: https://support.adobe.com/en/account-billing
+
+Thank you,
+Adobe Billing Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+
+Parsed JSON output: {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+Python output (decoded): {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+ml_score: 0.53613502546615, link_score: 1, combined: 0.86084050763984
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+
+Parsed JSON output: {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+Python output (decoded): {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+ml_score: 0.46824494189326, link_score: 1, combined: 0.84047348256798
+Database insert successful
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.164958849201619, \"reasons\": []}
+
+ml_score: 0.16495884920162 | link_score: 0 | combined: 0.082479424600809
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Billing Dept <billing@adobesupport-updates.net>
+Subject: Action Required: Subscription Renewal Pending
+
+Dear Customer,
+
+Our system shows your Creative Cloud subscription has an issue with the current payment method and will expire soon. To make sure you do not lose access to your projects and cloud files, please verify and update your billing details.
+
+Account ID: AC-472839
+Amount due: USD 29.99
+
+Verify here (this is a direct link to update your payment info): https://adobe-cloud-services.net/renewal/AC-472839
+
+We request that you complete this update within 72 hours to avoid temporary suspension of services. If you have already updated your payment method in the last 48 hours, no action is required.
+
+For questions, you can contact our billing team at billing-support@adobe.com or visit our support center: https://support.adobe.com/en/account-billing
+
+Thank you,
+Adobe Billing Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.5361350254661467, \"reasons\": [\"Phishing keywords: update\"]}
+
+ml_score: 0.53613502546615 | link_score: 0.7 | combined: 0.61806751273307
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.4682449418932557, \"reasons\": [\"Phishing keywords: secure, alert, bank, security\"]}
+
+ml_score: 0.46824494189326 | link_score: 1 | combined: 0.73412247094663
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder - Project Update
+
+Hi Haikal,
+
+Just a reminder that we have our project meeting scheduled tomorrow at 10:00 AM.
+Here’s the meeting link: https://teams.microsoft.com/meeting/abc123
+
+See you then 
+
+Best regards,  
+Nadia from IT Department" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.6259370175417989, \"reasons\": [\"Phishing keywords: update\"]}
+
+ml_score: 0.6259370175418 | link_score: 0.5 | combined: 0.5629685087709
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Verify Your Account Details
+
+Dear User,
+
+We recently noticed a new login attempt from an unknown device.  
+Please verify your account to ensure your information is safe.
+
+Click here to verify: https://secure-login-update.com/account/verify
+
+If this wasn’t you, your account may be locked.
+
+Thank you,  
+Support Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.9303904983971882, \"reasons\": [\"Phishing keywords: verify, account\"]}
+
+ml_score: 0.93039049839719 | link_score: 0.3 | combined: 0.61519524919859
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Urgent: Your Bank Account Has Been Suspended 
+
+Dear Customer,
+
+We have detected unauthorized transactions on your account.  
+To restore access, please confirm your identity immediately.
+
+Click below to update your banking information:  
+https://maybank-securelogin-update.com/restore
+
+Failure to act within 24 hours will result in permanent suspension.
+
+Maybank Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8925697344990478, \"reasons\": [\"Phishing keywords: suspend, account, urgent, bank\"]}
+
+ml_score: 0.89256973449905 | link_score: 0.3 | combined: 0.59628486724952
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 0, \"score\": 0.26840146036579465, \"reasons\": []}
+
+ml_score: 0.26840146036579 | link_score: 0 | combined: 0.1342007301829
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8965266283713352, \"reasons\": [\"Phishing keywords: account\"]}
+
+ml_score: 0.89652662837134 | link_score: 0.3 | combined: 0.59826331418567
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.9469638113489589, \"reasons\": [\"Phishing keywords: verify, account, urgent, bank\"]}
+
+ml_score: 0.94696381134896 | link_score: 1 | combined: 0.97348190567448
+Executing command: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Urgent: Your Bank Account Has Been Suspended 
+
+Dear Customer,
+
+We have detected unauthorized transactions on your account.  
+To restore access, please confirm your identity immediately.
+
+Click below to update your banking information:  
+https://maybank-securelogin-update.com/restore
+
+Failure to act within 24 hours will result in permanent suspension.
+
+Maybank Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+Raw Python output: {\"prediction\": 1, \"score\": 0.8925697344990478, \"reasons\": [\"Phishing keywords: suspend, account, urgent, bank\"]}
+
+ml_score: 0.89256973449905 | link_score: 0.3 | combined: 0.59628486724952
+[2025-10-13 17:23:06] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder
+
+Hi Ahmad,
+
+Just a friendly reminder about our team meeting tomorrow at 10:00 AM in the conference room.  
+Please review the attached agenda before attending.
+
+Best regards,  
+John Doe" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:23:12] Raw Python stdout: {\"prediction\": 0, \"score\": 0.1870795512088745, \"reasons\": []}
+
+[2025-10-13 17:23:12] ML=0.18707955120887, Link=0, Combined=0.11224773072532, Level=Low
+[2025-10-13 17:23:23] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Account Verification Needed
+
+Dear Ahmad,
+
+We noticed unusual activity in your account.  
+Please verify your login details to avoid temporary suspension:  
+https://secure-login-check.com/verify  
+
+Thank you,  
+Customer Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:23:25] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6946090057734939, \"reasons\": [\"Phishing keywords detected: account\"]}
+
+[2025-10-13 17:23:25] ML=0.69460900577349, Link=0.6, Combined=0.6567654034641, Level=High
+[2025-10-13 17:23:38] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Urgent - Account Locked
+
+Dear Ahmad,
+
+Your PayPal account has been locked due to unauthorized access.  
+Click the link below immediately to unlock your account and confirm your identity:  
+http://192.168.1.10/paypal-secure-update  
+or  
+https://bit.ly/paypal-verify-now  
+
+Failure to act within 24 hours will result in permanent account suspension.
+
+Regards,  
+PayPal Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:23:41] Raw Python stdout: {\"prediction\": 1, \"score\": 0.7408468928696746, \"reasons\": [\"Phishing keywords detected: account, urgent, locked\"]}
+
+[2025-10-13 17:23:41] ML=0.74084689286967, Link=1, Combined=0.9645081357218, Level=High
+[2025-10-13 17:24:12] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder - Project Discussion
+
+Hi Team,
+
+This is a reminder about our project discussion scheduled for tomorrow at 10:00 AM in the main conference room.  
+Please bring along your notes and updates.  
+
+If you cannot attend, kindly reply to this email.  
+
+Thanks,  
+Sarah" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:24:15] Raw Python stdout: {\"prediction\": 0, \"score\": 0.13091304699973402, \"reasons\": []}
+
+[2025-10-13 17:24:15] ML=0.13091304699973, Link=0, Combined=0.07854782819984, Level=Low
+[2025-10-13 17:24:25] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Important Account Notification  
+
+Dear Customer,  
+
+We noticed unusual activity in your account. Please review your details immediately.  
+
+👉 Click here to confirm: http://update-info.account-checker.xyz/login  
+
+If you do not act within 24 hours, access may be limited.  
+
+Thank you,  
+Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:24:28] Raw Python stdout: {\"prediction\": 1, \"score\": 0.8537331779611619, \"reasons\": [\"Phishing keywords detected: account\"]}
+
+[2025-10-13 17:24:28] ML=0.85373317796116, Link=0.85, Combined=0.9322399067767, Level=High
+[2025-10-13 17:24:37] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: URGENT: Verify Your Bank Account Now  
+
+Dear User,  
+
+Your bank account has been **suspended due to unauthorized access**.  
+To restore access, you must verify your identity immediately.  
+
+👉 Secure Verification Link: http://192.168.1.100/verify-account  
+👉 Backup Link: http://bit.ly/secure-login  
+
+Failure to act within 12 hours will result in **permanent suspension**.  
+
+Regards,  
+Bank Security Department" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:24:39] Raw Python stdout: {\"prediction\": 1, \"score\": 0.8488605835573487, \"reasons\": [\"Phishing keywords detected: verify, account, urgent, bank\"]}
+
+[2025-10-13 17:24:39] ML=0.84886058355735, Link=1, Combined=1, Level=High
+[2025-10-13 17:40:01] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Urgent - Account Locked
+
+Dear Ahmad,
+
+Your PayPal account has been locked due to unauthorized access.  
+Click the link below immediately to unlock your account and confirm your identity:  
+http://192.168.1.10/paypal-secure-update  
+or  
+https://bit.ly/paypal-verify-now  
+
+Failure to act within 24 hours will result in permanent account suspension.
+
+Regards,  
+PayPal Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:40:06] Raw Python stdout: {\"prediction\": 1, \"score\": 0.7408468928696746, \"reasons\": [\"Phishing keywords detected: account, urgent, locked\"]}
+
+[2025-10-13 17:40:07] ML=0.74084689286967, Link=1, Combined=0.9045081357218, Level=High
+[2025-10-13 17:40:52] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Urgent - Account Locked
+
+Dear Ahmad,
+
+Your PayPal account has been locked due to unauthorized access.  
+Click the link below immediately to unlock your account and confirm your identity:  
+http://192.168.1.10/paypal-secure-update  
+or  
+https://bit.ly/paypal-verify-now  
+
+Failure to act within 24 hours will result in permanent account suspension.
+
+Regards,  
+PayPal Security Team" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:40:55] Raw Python stdout: {\"prediction\": 1, \"score\": 0.7408468928696746, \"reasons\": [\"Phishing keywords detected: account, urgent, locked\"]}
+
+[2025-10-13 17:40:55] ML=0.74084689286967, Link=1, Combined=0.9045081357218, Level=High
+[2025-10-13 17:41:05] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Account Verification Needed
+
+Dear Ahmad,
+
+We noticed unusual activity in your account.  
+Please verify your login details to avoid temporary suspension:  
+https://secure-login-check.com/verify  
+
+Thank you,  
+Customer Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:41:07] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6946090057734939, \"reasons\": [\"Phishing keywords detected: account\"]}
+
+[2025-10-13 17:41:07] ML=0.69460900577349, Link=0.5, Combined=0.6167654034641, Level=Medium
+[2025-10-13 17:41:19] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "Subject: Meeting Reminder
+
+Hi Ahmad,
+
+Just a friendly reminder about our team meeting tomorrow at 10:00 AM in the conference room.  
+Please review the attached agenda before attending.
+
+Best regards,  
+John Doe" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:41:21] Raw Python stdout: {\"prediction\": 0, \"score\": 0.1870795512088745, \"reasons\": []}
+
+[2025-10-13 17:41:21] ML=0.18707955120887, Link=0, Combined=0.11224773072532, Level=Low
+[2025-10-13 17:41:34] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:41:37] Raw Python stdout: {\"prediction\": 0, \"score\": 0.20663129146280737, \"reasons\": []}
+
+[2025-10-13 17:41:37] ML=0.20663129146281, Link=0, Combined=0.12397877487768, Level=Low
+[2025-10-13 17:41:48] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Billing Dept <billing@adobesupport-updates.net>
+Subject: Action Required: Subscription Renewal Pending
+
+Dear Customer,
+
+Our system shows your Creative Cloud subscription has an issue with the current payment method and will expire soon. To make sure you do not lose access to your projects and cloud files, please verify and update your billing details.
+
+Account ID: AC-472839
+Amount due: USD 29.99
+
+Verify here (this is a direct link to update your payment info): https://adobe-cloud-services.net/renewal/AC-472839
+
+We request that you complete this update within 72 hours to avoid temporary suspension of services. If you have already updated your payment method in the last 48 hours, no action is required.
+
+For questions, you can contact our billing team at billing-support@adobe.com or visit our support center: https://support.adobe.com/en/account-billing
+
+Thank you,
+Adobe Billing Support" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:41:51] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6555426665923382, \"reasons\": [\"Phishing keywords detected: update\"]}
+
+[2025-10-13 17:41:51] ML=0.65554266659234, Link=1, Combined=0.7933255999554, Level=Medium
+[2025-10-13 17:42:02] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-13 17:42:04] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6057976831533072, \"reasons\": [\"Phishing keywords detected: secure, alert, bank, security\"]}
+
+[2025-10-13 17:42:04] ML=0.60579768315331, Link=1, Combined=0.82347860989198, Level=High
+[2025-10-14 08:19:50] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-14 08:20:06] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6057976831533072, \"reasons\": [\"Phishing keywords detected: secure, alert, bank, security\"]}
+
+[2025-10-14 08:20:06] ML=0.60579768315331, Link=1, Combined=0.82347860989198, Level=High
+[2025-10-30 14:42:28] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-30 14:43:22] Raw Python stdout: {\"prediction\": 0, \"score\": 0.20663129146280737, \"reasons\": []}
+
+[2025-10-30 14:43:23] ML=0.20663129146281, Link=0, Combined=0.12397877487768, Level=Low
+[2025-10-30 14:44:02] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-30 14:44:14] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6057976831533072, \"reasons\": [\"Phishing keywords detected: secure, alert, bank, security\"]}
+
+[2025-10-30 14:44:15] ML=0.60579768315331, Link=1, Combined=0.82347860989198, Level=High
+[2025-10-30 15:40:23] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "rom: Training Team <training@yourcompany.com>
+Subject: Invitation – Professional Development Workshop (Nov 5)
+
+Hello Ahmad,
+
+We’re pleased to invite you to our upcoming Professional Development Workshop on **Nov 5** from **09:30 AM – 12:30 PM** at the Main Hall. The session will cover time management, effective communication, and a short hands-on activity focused on practical cybersecurity hygiene for office staff.
+
+Agenda:
+- 09:30 – Welcome and introductions
+- 09:45 – Time management techniques (workshop)
+- 10:30 – Break
+- 10:45 – Communication skills & email best practices
+- 11:30 – Cyber hygiene: passwords and account safety
+- 12:00 – Q&A and closing
+
+Please confirm your attendance by replying to this email or by visiting our internal registration page: https://intranet.yourcompany.com/events/register?event=PDW2025
+
+If you have any dietary restrictions for the light refreshments, reply to HR at hr@yourcompany.com. We look forward to your participation.
+
+Best regards,
+Lina Ahmad
+Training Coordinator
+YourCompany" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-30 15:40:40] Raw Python stdout: {\"prediction\": 0, \"score\": 0.20663129146280737, \"reasons\": []}
+
+[2025-10-30 15:40:40] ML=0.20663129146281, Link=0, Combined=0.12397877487768, Level=Low
+[2025-10-30 15:41:17] Executing: "C:\Users\Ahmad Haikal\AppData\Local\Programs\Python\Python312\python.exe" "C:\xampp\htdocs\phishguard\predict.py" "From: Security Alerts <alerts@bankofmalaysia-secure.com>
+Subject: IMMEDIATE: Fraudulent Activity Detected — VERIFY NOW
+
+Dear Customer,
+
+We have detected multiple fraudulent attempts to access your online banking account and several transactions that we could not authorize. As a protective measure, we have temporarily frozen transfers and blocked some account functions.
+
+Suspicious events:
+- Unrecognized login from Moscow at 02:14 AM (GMT+8)
+- Pending outgoing transfer RM 3,750 to account 0123456789 (unknown beneficiary)
+- Changes to registered phone number detected
+
+To restore full access and confirm your identity, you MUST verify your account immediately using the secure verification portal below:
+
+Primary verification: http://bankofmalaysia-secure.com/verify?acct=998231
+Backup verification: http://secure-bank-login.net/verify/998231
+
+If you do not complete verification within **12 hours**, your account will be permanently suspended and you may lose pending transactions. Please do NOT reply to this email; use only the verification links above.
+
+If you believe this notice is an error, call our fraud hotline immediately at +60-3-5555-0000.
+
+Sincerely,
+Online Security Team
+Bank of Malaysia" 2>C:\xampp\htdocs\phishguard\python_err.log
+[2025-10-30 15:41:20] Raw Python stdout: {\"prediction\": 1, \"score\": 0.6057976831533072, \"reasons\": [\"Phishing keywords detected: secure, alert, bank, security\"]}
+
+[2025-10-30 15:41:20] ML=0.60579768315331, Link=1, Combined=0.82347860989198, Level=High

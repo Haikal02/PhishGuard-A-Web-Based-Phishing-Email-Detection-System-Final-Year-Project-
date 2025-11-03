@@ -1,0 +1,256 @@
+2025-07-22 19:50:41,281 - DEBUG - Loaded dataset with 586 records
+2025-07-22 19:50:41,287 - DEBUG - After cleaning, dataset has 106 records
+2025-07-22 19:50:41,288 - DEBUG - Class distribution:
+label
+0    56
+1    50
+2025-07-22 19:50:41,305 - DEBUG - TF-IDF transformation completed
+2025-07-22 19:50:41,306 - DEBUG - Training set size: 84, Test set size: 22
+2025-07-22 19:50:41,310 - DEBUG - Model training completed
+2025-07-22 19:50:41,319 - DEBUG - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      1.00      0.97        14
+           1       1.00      0.88      0.93         8
+
+    accuracy                           0.95        22
+   macro avg       0.97      0.94      0.95        22
+weighted avg       0.96      0.95      0.95        22
+
+2025-07-22 19:50:41,322 - DEBUG - Model and vectorizer saved successfully
+2025-07-22 20:17:17,597 - DEBUG - Loaded dataset with 586 records
+2025-07-22 20:17:17,599 - DEBUG - After cleaning, dataset has 106 records
+2025-07-22 20:17:17,600 - DEBUG - Class distribution:
+label
+0    56
+1    50
+2025-07-22 20:17:17,603 - DEBUG - TF-IDF transformation completed
+2025-07-22 20:17:17,605 - DEBUG - Training set size: 84, Test set size: 22
+2025-07-22 20:17:17,608 - DEBUG - Model training completed
+2025-07-22 20:17:17,615 - DEBUG - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      1.00      0.97        14
+           1       1.00      0.88      0.93         8
+
+    accuracy                           0.95        22
+   macro avg       0.97      0.94      0.95        22
+weighted avg       0.96      0.95      0.95        22
+
+2025-07-22 20:17:17,617 - DEBUG - Model and vectorizer saved successfully
+2025-07-22 20:17:20,800 - DEBUG - Loaded dataset with 586 records
+2025-07-22 20:17:20,802 - DEBUG - After cleaning, dataset has 106 records
+2025-07-22 20:17:20,803 - DEBUG - Class distribution:
+label
+0    56
+1    50
+2025-07-22 20:17:20,807 - DEBUG - TF-IDF transformation completed
+2025-07-22 20:17:20,808 - DEBUG - Training set size: 84, Test set size: 22
+2025-07-22 20:17:20,811 - DEBUG - Model training completed
+2025-07-22 20:17:20,819 - DEBUG - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      1.00      0.97        14
+           1       1.00      0.88      0.93         8
+
+    accuracy                           0.95        22
+   macro avg       0.97      0.94      0.95        22
+weighted avg       0.96      0.95      0.95        22
+
+2025-07-22 20:17:20,821 - DEBUG - Model and vectorizer saved successfully
+2025-07-22 20:45:13,685 - DEBUG - Starting model training
+2025-07-22 20:45:13,685 - DEBUG - Loading dataset
+2025-07-22 20:45:13,687 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-07-22 20:45:13,689 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-07-22 20:45:13,689 - DEBUG - Extracting features
+2025-07-22 20:45:13,695 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-07-22 20:45:13,696 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-07-22 20:45:13,696 - DEBUG - Training model
+2025-07-22 20:45:13,701 - DEBUG - Model training completed
+2025-07-22 20:45:13,705 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-07-22 20:45:13,705 - DEBUG - Saving model and vectorizer
+2025-07-22 20:45:13,707 - DEBUG - Model and vectorizer saved successfully
+2025-07-22 21:10:42,496 - DEBUG - Starting model training
+2025-07-22 21:10:42,496 - DEBUG - Loading dataset
+2025-07-22 21:10:42,498 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-07-22 21:10:42,499 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-07-22 21:10:42,499 - DEBUG - Extracting features
+2025-07-22 21:10:42,506 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-07-22 21:10:42,507 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-07-22 21:10:42,507 - DEBUG - Training model
+2025-07-22 21:10:42,510 - DEBUG - Model training completed
+2025-07-22 21:10:42,515 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-07-22 21:10:42,515 - DEBUG - Saving model and vectorizer
+2025-07-22 21:10:42,517 - DEBUG - Model and vectorizer saved successfully
+2025-07-23 12:51:16,475 - DEBUG - Starting model training
+2025-07-23 12:51:16,476 - DEBUG - Loading dataset
+2025-07-23 12:51:16,480 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-07-23 12:51:16,483 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-07-23 12:51:16,483 - DEBUG - Extracting features
+2025-07-23 12:51:16,492 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-07-23 12:51:16,494 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-07-23 12:51:16,494 - DEBUG - Training model
+2025-07-23 12:51:16,504 - DEBUG - Model training completed
+2025-07-23 12:51:16,508 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-07-23 12:51:16,508 - DEBUG - Saving model and vectorizer
+2025-07-23 12:51:16,510 - DEBUG - Model and vectorizer saved successfully
+2025-07-23 13:04:51,832 - DEBUG - Starting model training
+2025-07-23 13:04:51,833 - DEBUG - Loading dataset
+2025-07-23 13:04:51,846 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-07-23 13:04:51,847 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-07-23 13:04:51,847 - DEBUG - Extracting features
+2025-07-23 13:04:51,864 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-07-23 13:04:51,865 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-07-23 13:04:51,865 - DEBUG - Training model
+2025-07-23 13:04:51,868 - DEBUG - Model training completed
+2025-07-23 13:04:51,872 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-07-23 13:04:51,872 - DEBUG - Saving model and vectorizer
+2025-07-23 13:04:51,875 - DEBUG - Model and vectorizer saved successfully
+2025-10-10 20:37:03,382 - DEBUG - Starting model training
+2025-10-10 20:37:03,382 - DEBUG - Loading dataset
+2025-10-10 20:37:03,420 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-10-10 20:37:03,425 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-10-10 20:37:03,425 - DEBUG - Extracting features
+2025-10-10 20:37:03,459 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-10-10 20:37:03,464 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-10-10 20:37:03,464 - DEBUG - Training model
+2025-10-10 20:37:03,476 - DEBUG - Model training completed
+2025-10-10 20:37:03,495 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-10-10 20:37:03,495 - DEBUG - Saving model and vectorizer
+2025-10-10 20:37:03,507 - DEBUG - Model and vectorizer saved successfully
+2025-10-10 21:11:16,058 - DEBUG - Starting model training
+2025-10-10 21:11:16,058 - DEBUG - Loading dataset
+2025-10-10 21:11:16,083 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-10-10 21:11:16,115 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-10-10 21:11:16,115 - DEBUG - Extracting features
+2025-10-10 21:11:16,176 - DEBUG - Features extracted, X shape: (586, 263), y shape: (586,)
+2025-10-10 21:11:16,179 - DEBUG - Training set: (468, 263), Test set: (118, 263)
+2025-10-10 21:11:16,179 - DEBUG - Training model
+2025-10-10 21:11:16,224 - DEBUG - Model training completed
+2025-10-10 21:11:16,232 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98        61
+           1       0.98      0.98      0.98        57
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-10-10 21:11:16,232 - DEBUG - Saving model and vectorizer
+2025-10-10 21:11:16,235 - DEBUG - Model and vectorizer saved successfully
+2025-10-10 22:32:34,022 - DEBUG - Starting model training
+2025-10-10 22:32:34,026 - DEBUG - Loading dataset
+2025-10-10 22:32:34,053 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-10-10 22:32:34,074 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-10-10 22:32:34,074 - DEBUG - Extracting features
+2025-10-10 22:32:34,129 - DEBUG - Features extracted, X shape: (586, 588), y shape: (586,), vocab size: 587
+2025-10-10 22:32:34,143 - DEBUG - Training set: (468, 588), Test set: (118, 588)
+2025-10-10 22:32:34,143 - DEBUG - Training model
+2025-10-10 22:32:34,193 - DEBUG - Model training completed
+2025-10-10 22:32:34,212 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+      Benign       0.97      1.00      0.98        60
+    Phishing       1.00      0.97      0.98        58
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-10-10 22:32:34,212 - DEBUG - Saving model and vectorizer
+2025-10-10 22:32:34,251 - DEBUG - Model and vectorizer saved successfully
+2025-10-10 22:50:53,368 - DEBUG - Starting model training
+2025-10-10 22:50:53,368 - DEBUG - Loading dataset
+2025-10-10 22:50:53,384 - DEBUG - Dataset loaded, shape: (586, 2)
+2025-10-10 22:50:53,404 - DEBUG - Cleaned dataset, shape: (586, 2)
+2025-10-10 22:50:53,404 - DEBUG - Extracting features
+2025-10-10 22:50:53,431 - DEBUG - Features extracted, X shape: (586, 588), y shape: (586,), vocab size: 587
+2025-10-10 22:50:53,439 - DEBUG - Training set: (468, 588), Test set: (118, 588)
+2025-10-10 22:50:53,440 - DEBUG - Training model
+2025-10-10 22:50:53,475 - DEBUG - Model training completed
+2025-10-10 22:50:53,475 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+      Benign       0.97      1.00      0.98        60
+    Phishing       1.00      0.97      0.98        58
+
+    accuracy                           0.98       118
+   macro avg       0.98      0.98      0.98       118
+weighted avg       0.98      0.98      0.98       118
+
+2025-10-10 22:50:53,475 - DEBUG - Saving model and vectorizer
+2025-10-10 22:50:53,506 - DEBUG - Model and vectorizer saved successfully
+2025-10-13 22:53:37,598 - INFO - Starting model training
+2025-10-13 22:53:37,627 - INFO - Dataset loaded: (586, 2)
+2025-10-13 22:53:37,855 - INFO - Model training completed successfully.
+2025-10-13 22:53:37,873 - INFO - Accuracy: 0.9863945578231292
+2025-10-13 22:53:37,873 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+        Safe       0.97      1.00      0.99        74
+    Phishing       1.00      0.97      0.99        73
+
+    accuracy                           0.99       147
+   macro avg       0.99      0.99      0.99       147
+weighted avg       0.99      0.99      0.99       147
+
+2025-10-13 22:53:37,891 - INFO - Model and vectorizer saved (phish_model.pkl, vectorizer.pkl)
+2025-10-13 23:01:20,230 - DEBUG - Starting model training...
+2025-10-13 23:01:20,316 - DEBUG - Model trained successfully
+2025-10-13 23:01:20,330 - INFO - Classification report:
+              precision    recall  f1-score   support
+
+        Safe       1.00      1.00      1.00        60
+    Phishing       1.00      1.00      1.00        58
+
+    accuracy                           1.00       118
+   macro avg       1.00      1.00      1.00       118
+weighted avg       1.00      1.00      1.00       118
+
+2025-10-13 23:01:20,342 - DEBUG - Pipeline saved as phish_pipeline.pkl
