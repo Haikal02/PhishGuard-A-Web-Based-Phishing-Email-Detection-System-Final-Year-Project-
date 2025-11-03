@@ -17,7 +17,7 @@ function sendOTPEmail($to, $otp) {
         $mail->Host       = 'smtp.gmail.com'; // or smtp.mailtrap.io if you're testing
         $mail->SMTPAuth   = true;
         $mail->Username   = 'kl2311015274@student.uptm.edu.my'; // your email
-        $mail->Password   = 'ckbg bgbu iots jank';  // app password, not your real Gmail password
+        $mail->Password   = '**** **** **** ****';  // app password, not your real Gmail password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = 587;
 
